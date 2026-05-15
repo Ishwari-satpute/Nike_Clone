@@ -1,0 +1,8 @@
+{
+    "liveServer.settings.port": 5502,
+    "editor.tokenColorCustomizations": {
+        "comments": "",
+        "textMateRules": []
+    },
+    "livePreview.defaultPreviewPath": "/index.html"
+}
